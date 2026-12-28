@@ -1,0 +1,1 @@
+Developed an Indian Currency Recognition System that identifies and classifies Indian banknotes using image processing and computer vision techniques. The system helps recognize currency denominations automatically, achieving 92% accuracy.
